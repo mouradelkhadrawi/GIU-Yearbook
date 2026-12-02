@@ -1,0 +1,1 @@
+This is not an image. The API must refuse it with 422.
